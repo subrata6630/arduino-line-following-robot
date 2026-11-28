@@ -207,3 +207,13 @@ These values are defined near the top of the Arduino sketch and can be tuned for
 ## Notes
 
 This README documents the uploaded Arduino sketch and Python controller. The pin assignments and behavior above reflect those files; verify the physical wiring before applying power, especially the motor-driver enable/PWM connections.
+
+
+
+## 🎥 Project Demo
+
+Watch the Arduino 5-Sensor Line-Following Robot in action!
+
+[![Arduino 5-Sensor Line-Following Robot](https://img.youtube.com/vi/jjjiFXwIbhg/hqdefault.jpg)](https://youtube.com/shorts/jjjiFXwIbhg?si=t-SxtcktWMDJDS84)
+
+▶️ [Watch Full Demo on YouTube](https://youtube.com/shorts/jjjiFXwIbhg?si=t-SxtcktWMDJDS84)
