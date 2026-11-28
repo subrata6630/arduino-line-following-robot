@@ -1,6 +1,3 @@
-# arduino-line-following-robot
-
-
 # Arduino 5-Sensor Line-Following Robot Car
 
 An Arduino Uno robot car with **automatic line-following**, **manual keyboard control**, and **ultrasonic obstacle stopping**. A Python desktop application sends movement commands to the Arduino over USB serial.
