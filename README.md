@@ -67,7 +67,7 @@ Use a common ground between the Arduino, motor driver, sensors, and power system
 
 ```text
 .
-├── sketch_nov4a_copy_20261128203044.ino   # Arduino firmware
+├── robot_auto_manual_line_follower.ino   # Arduino firmware
 ├── robot_control.py                       # Python keyboard controller
 └── README.md                               # Project documentation
 ```
