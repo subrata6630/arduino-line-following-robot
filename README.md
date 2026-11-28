@@ -105,7 +105,7 @@ py -m pip install pyserial pynput
 
 1. Assemble the chassis, motors, sensors, motor driver, and ultrasonic sensor.
 2. Check all power and ground connections. Keep the wheels off the floor during the first motor test.
-3. Open `sketch_nov4a_copy_20261128203044.ino` in Arduino IDE.
+3. Open `robot_auto_manual_line_follower.ino` in Arduino IDE.
 4. Select **Arduino Uno** and the correct serial/COM port.
 5. Upload the sketch to the board.
 6. Connect the Arduino to the computer over USB.
